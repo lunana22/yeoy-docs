@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yeoy-erp 개인정보처리방침</title>
+<style>
+  body { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", sans-serif; line-height: 1.7; color: #1f2328; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #e5e7eb; padding-bottom: .3rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #d1d5db; padding: .5rem .6rem; text-align: left; }
+  th { background: #f6f8fa; }
+  a { color: #0969da; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 1.5rem 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0d1117; color: #e6edf3; }
+    h2 { border-color: #30363d; } th { background: #161b22; } th, td { border-color: #30363d; }
+    a { color: #58a6ff; } hr { border-color: #30363d; }
+  }
+</style>
+</head>
+<body>
+<h1>yeoy-erp 개인정보처리방침</h1>
+<p><strong>시행일: 2026-12-21</strong></p>
+<p>yeoy-erp(이하 "앱")는 yeoy가 자기 사업의 지출·구독·기한을 적어 두는 내부 장부입니다. 앱은 운영자 본인만 쓰고, 운영자가 직접 연결한 자기 Gmail 메일함만 읽습니다. 다른 사람의 데이터를 수집하지 않습니다.</p>
+<h2>1. 접근하는 Google 사용자 데이터</h2>
+<table>
+<thead><tr><th>범위(Scope)</th><th>용도</th></tr></thead>
+<tbody>
+<tr><td>gmail.readonly</td><td>운영자 메일함에서 영수증·결제 안내 메일을 찾아 읽고 지출 초안을 만듦</td></tr>
+</tbody>
+</table>
+<p>앱은 메일을 보내거나, 지우거나, 고치거나, 라벨을 바꾸지 않습니다. 요청하는 권한은 위 하나뿐입니다.</p>
+<h2>2. 어떤 메일을 읽나</h2>
+<ul>
+<li>운영자가 앱에 <strong>등록한 보낸 곳</strong>(보낸 주소·보낸 이름·제목 말 가운데 적어 둔 것)에 맞는 메일</li>
+<li>운영자가 <strong>전달 허용 주소</strong>로 등록한 주소가 전달한 메일</li>
+<li>보낸 곳을 새로 등록할 때, 그 이름으로 영수증·결제 메일이 있는지 미리 찾아 보는 것(찾은 수와 앞의 세 통의 제목·보낸 주소만 화면에 보이고 저장하지 않음)</li>
+</ul>
+<p>그 밖의 메일은 찾지도 읽지도 않습니다. 메일함 주소는 연결된 계정을 확인하는 데만 씁니다.</p>
+<h2>3. 저장하는 것</h2>
+<table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>연결 정보</td><td>메일함 주소와 Google이 준 갱신 토큰. 토큰은 암호화해 저장하고 로그에 남기지 않음</td></tr>
+<tr><td>읽은 메일</td><td>보낸 주소·보낸 이름·제목·받은 때·본문 글, 그리고 10MB 이하인 메일은 원본 전체(첨부가 들어 있을 수 있음). 앱이 첨부 파일을 열어 읽지는 않음</td></tr>
+<tr><td>읽은 값</td><td>메일에서 뽑은 받는 곳·금액·통화·날짜·기간·카드 종류와 끝 네 자리 등 지출을 적는 데 필요한 값</td></tr>
+</tbody>
+</table>
+<ul>
+<li>저장하는 곳은 운영자가 직접 관리하는 컴퓨터의 데이터베이스입니다. 이 서버는 인터넷에 공개되어 있지 않고 운영자의 사설망 안에서만 열립니다.</li>
+<li>데이터베이스는 날마다 백업됩니다. 백업 파일은 같은 컴퓨터에 7일 안팎 남고, 암호화한 사본이 운영자 본인의 Apple iCloud Drive에 14일 동안 보관됩니다.</li>
+<li>저장한 메일과 읽은 값에는 정해 둔 자동 삭제 기간이 없습니다. 장부의 근거로 남겨 두며, 운영자가 지울 때까지 보관합니다.</li>
+</ul>
+<h2>4. AI 모델로 읽기</h2>
+<p>영수증 메일에서 금액·날짜 같은 값을 뽑기 위해, 앱은 그 메일의 <strong>제목·보낸 이름·받은 때·본문 글</strong>을 Anthropic의 Claude 모델에 보냅니다. 운영자 본인의 Claude 계정으로, 메일 한 통을 읽는 그때에만 보냅니다. 원본 파일과 첨부, 메일함 주소, 토큰은 보내지 않습니다. 모델은 도구 없이 글만 읽고 정해진 꼴의 답을 돌려주며, 앱은 그 답을 위 3번의 "읽은 값"으로 저장합니다.</p>
+<p>앱은 Google 사용자 데이터를 AI 모델을 개발·개선·학습시키는 데 쓰지 않습니다. Anthropic에서의 처리에는 <a href="https://www.anthropic.com/legal/privacy">Anthropic의 개인정보처리방침</a>과 이용약관이 적용됩니다.</p>
+<h2>5. 그 밖의 전송과 공유</h2>
+<ul>
+<li>새 지출 초안이나 결제 문제가 생기면, <strong>보낸 곳 이름·금액·상태</strong>가 담긴 알림 한 줄이 운영자 본인의 Discord 채널로 갑니다. 메일 본문은 보내지 않습니다.</li>
+<li>위 4번과 이 알림, 3번의 백업 말고는 Google 사용자 데이터를 제3자에게 보내지 않습니다. 판매하지 않으며, 광고·신용 평가·마케팅 목적으로 쓰지 않습니다.</li>
+<li>저장한 메일을 볼 수 있는 사람은 운영자 본인뿐입니다.</li>
+</ul>
+<h2>6. Google API 서비스 사용자 데이터 정책 준수</h2>
+<p>앱이 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 것은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</p>
+<h2>7. 연결 해제와 삭제</h2>
+<ul>
+<li>앱의 설정에서 메일함을 해제하면 저장된 토큰을 지우고 Google에 권한 철회를 요청합니다. 그 뒤로는 그 메일함을 읽지 않습니다.</li>
+<li>해제해도 이미 읽어 저장한 메일과 장부 기록은 남습니다. 지우려면 운영자가 데이터베이스에서 직접 지웁니다.</li>
+<li><a href="https://myaccount.google.com/permissions">Google 계정 › 서드파티 앱 및 서비스</a>에서도 언제든 yeoy-erp의 접근 권한을 철회할 수 있습니다.</li>
+</ul>
+<h2>8. 문의</h2>
+<p>contact@yeoy.cc</p>
+<hr />
+<h1>yeoy-erp Privacy Policy</h1>
+<p><strong>Effective: 2026-12-21</strong></p>
+<p>yeoy-erp ("the app") is an internal ledger used by yeoy to record its own business expenses, subscriptions and due dates. Only the operator uses it, and it reads only the operator's own Gmail mailboxes that the operator connects. The app does not collect data from anyone else.</p>
+<ul>
+<li><strong>Data accessed:</strong> gmail.readonly — find and read receipt and payment-notice emails in the operator's mailbox to create expense drafts. The app never sends, deletes, modifies or labels mail. This is the only scope requested.</li>
+<li><strong>Which emails:</strong> emails matching senders the operator has registered in the app (sender address, sender name or subject words); emails forwarded by addresses the operator has allowed; and, when a sender is being registered, a preview search for receipt or payment emails under that name (only the count and the subject and sender address of the first three are shown, and nothing is stored). No other mail is searched or read. The mailbox address is used only to identify the connected account.</li>
+<li><strong>What is stored:</strong> the mailbox address and the refresh token issued by Google (the token is encrypted at rest and never logged); for each email read, the sender address and name, subject, received time and body text, plus the full original message when it is 10 MB or smaller (it may contain attachments; the app does not open attachments); and the values extracted from the email, such as payee, amount, currency, dates, billing period, card type and last four digits.</li>
+<li><strong>Where:</strong> in a database on a computer the operator manages. The server is not exposed to the public internet and is reachable only inside the operator's private network. The database is backed up daily; backup files stay on the same computer for about 7 days, and an encrypted copy is kept in the operator's own Apple iCloud Drive for 14 days.</li>
+<li><strong>Retention:</strong> stored emails and extracted values have no automatic deletion period. They are kept as supporting records for the ledger until the operator deletes them.</li>
+<li><strong>AI processing:</strong> to extract values such as amount and date, the app sends the email's subject, sender name, received time and body text to Anthropic's Claude model, under the operator's own Claude account and only at the moment that email is read. The original message, attachments, mailbox address and tokens are not sent. The model reads the text without tools and returns a structured answer, which the app stores as the extracted values above. The app does not use Google user data to develop, improve or train AI models. Processing by Anthropic is subject to <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a> and terms.</li>
+<li><strong>Other transfers and sharing:</strong> when a new expense draft or a payment problem appears, a one-line alert containing the sender's name, the amount and the status is sent to the operator's own Discord channel; email bodies are not sent. Apart from the AI processing, this alert and the backup described above, Google user data is not transferred to third parties. It is never sold, and is not used for advertising, credit evaluation or marketing. Only the operator can view stored emails.</li>
+<li><strong>Limited Use:</strong> The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+<li><strong>Disconnecting and deletion:</strong> releasing a mailbox in the app's settings deletes the stored token and asks Google to revoke access; the mailbox is not read afterwards. Emails already stored and ledger records remain until the operator deletes them from the database. Access can also be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li><strong>Contact:</strong> contact@yeoy.cc</li>
+</ul>
+</body>
+</html>

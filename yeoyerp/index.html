@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yeoy-erp</title>
+<style>
+  body { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Hiragino Sans", sans-serif; line-height: 1.7; color: #1f2328; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #e5e7eb; padding-bottom: .3rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #d1d5db; padding: .5rem .6rem; text-align: left; }
+  th { background: #f6f8fa; }
+  a { color: #0969da; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 1.5rem 0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0d1117; color: #e6edf3; }
+    h2 { border-color: #30363d; } th { background: #161b22; } th, td { border-color: #30363d; }
+    a { color: #58a6ff; } hr { border-color: #30363d; }
+  }
+</style>
+</head>
+<body>
+<h1>yeoy-erp</h1>
+<p>yeoy-erp는 yeoy가 <strong>자기 사업의 지출·구독·기한을 적어 두는 내부 장부</strong>입니다. 일반 사용자에게 공개·판매되는 서비스가 아니며, 운영자 본인만 로그인해 씁니다. 서버는 운영자가 직접 관리하는 컴퓨터에서 돌고 인터넷에 공개되어 있지 않습니다.<br>
+yeoy-erp is an internal ledger used by yeoy to record its own business expenses, subscriptions and due dates. It is not offered to the public; only the operator signs in. It runs on a computer the operator manages and is not reachable from the public internet.</p>
+<h2>하는 일 · What it does</h2>
+<ul>
+<li>지출·구독·기한을 적고, 내야 할 돈과 다가오는 기한을 운영자에게 알림</li>
+<li>운영자가 연결한 자기 Gmail 메일함에서, 운영자가 등록한 보낸 곳의 영수증 메일을 읽어 지출 초안으로 만듦 (Gmail API, 읽기 전용)</li>
+<li>초안은 운영자가 화면에서 확인한 뒤 장부에 적힘</li>
+</ul>
+<h2>Google 계정 연결 · Google account access</h2>
+<p>yeoy-erp가 요청하는 권한은 Gmail <strong>읽기 전용</strong>(<code>gmail.readonly</code>) 하나입니다. 메일을 보내거나 지우거나 고치지 않습니다. 자세한 내용은 개인정보처리방침에 있습니다.<br>
+yeoy-erp requests a single scope, Gmail read-only (<code>gmail.readonly</code>). It never sends, deletes or modifies mail. Details are in the Privacy Policy.</p>
+<h2>문서 · Docs</h2>
+<ul>
+<li><a href="./privacy">개인정보처리방침 · Privacy Policy</a></li>
+<li><a href="./terms">이용약관 · Terms of Service</a></li>
+</ul>
+<h2>문의 · Contact</h2>
+<p><strong>Email</strong>: contact@yeoy.cc</p>
+</body>
+</html>
