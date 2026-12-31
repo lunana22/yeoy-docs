@@ -9,13 +9,6 @@
       "logoUrl": null
     },
     {
-      "id": "preset:spotify",
-      "name": "스포티파이",
-      "color": "#1DB954",
-      "categoryId": "preset:music",
-      "logoUrl": null
-    },
-    {
       "id": "preset:youtube",
       "name": "유튜브 프리미엄",
       "color": "#FF0000",
@@ -30,23 +23,16 @@
       "logoUrl": null
     },
     {
-      "id": "preset:applemusic",
-      "name": "애플 뮤직",
-      "color": "#FA243C",
-      "categoryId": "preset:music",
-      "logoUrl": null
-    },
-    {
-      "id": "preset:watcha",
-      "name": "왓챠",
-      "color": "#FF0558",
+      "id": "preset:tving",
+      "name": "티빙",
+      "color": "#FF153C",
       "categoryId": "preset:streaming",
       "logoUrl": null
     },
     {
-      "id": "preset:tving",
-      "name": "티빙",
-      "color": "#FF153C",
+      "id": "preset:wavve",
+      "name": "웨이브",
+      "color": "#1351F9",
       "categoryId": "preset:streaming",
       "logoUrl": null
     },
@@ -58,9 +44,9 @@
       "logoUrl": null
     },
     {
-      "id": "preset:wavve",
-      "name": "웨이브",
-      "color": "#1351F9",
+      "id": "preset:watcha",
+      "name": "왓챠",
+      "color": "#FF0558",
       "categoryId": "preset:streaming",
       "logoUrl": null
     },
@@ -86,6 +72,55 @@
       "logoUrl": null
     },
     {
+      "id": "preset:chzzk",
+      "name": "치지직 치트키",
+      "color": "#00E693",
+      "categoryId": "preset:streaming",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:crunchyroll",
+      "name": "크런치롤",
+      "color": "#FF5E00",
+      "categoryId": "preset:streaming",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:hbomax",
+      "name": "HBO Max",
+      "color": "#5B2EE5",
+      "categoryId": "preset:streaming",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:unext",
+      "name": "U-NEXT",
+      "color": "#0A7CC1",
+      "categoryId": "preset:streaming",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:spotify",
+      "name": "스포티파이",
+      "color": "#1DB954",
+      "categoryId": "preset:music",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:applemusic",
+      "name": "애플 뮤직",
+      "color": "#FA243C",
+      "categoryId": "preset:music",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:youtubemusic",
+      "name": "유튜브 뮤직",
+      "color": "#FF0000",
+      "categoryId": "preset:music",
+      "logoUrl": null
+    },
+    {
       "id": "preset:melon",
       "name": "멜론",
       "color": "#00CD3C",
@@ -100,24 +135,52 @@
       "logoUrl": null
     },
     {
-      "id": "preset:youtubemusic",
-      "name": "유튜브 뮤직",
-      "color": "#FF0000",
+      "id": "preset:flo",
+      "name": "플로",
+      "color": "#3F3FFF",
       "categoryId": "preset:music",
       "logoUrl": null
     },
     {
-      "id": "preset:chatgpt",
-      "name": "ChatGPT Plus",
-      "color": "#10A37F",
-      "categoryId": "preset:ai",
+      "id": "preset:bugs",
+      "name": "벅스",
+      "color": "#FF3B28",
+      "categoryId": "preset:music",
       "logoUrl": null
     },
     {
-      "id": "preset:claude",
-      "name": "클로드",
-      "color": "#D97757",
-      "categoryId": "preset:ai",
+      "id": "preset:mobile",
+      "name": "휴대폰 요금",
+      "color": "#3B82C4",
+      "categoryId": "preset:living",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:internet",
+      "name": "인터넷·TV",
+      "color": "#5C6BC0",
+      "categoryId": "preset:living",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:rental",
+      "name": "렌탈",
+      "color": "#26A69A",
+      "categoryId": "preset:living",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:insurance",
+      "name": "보험",
+      "color": "#7E8C9A",
+      "categoryId": "preset:living",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:gym",
+      "name": "헬스장",
+      "color": "#EF6C4D",
+      "categoryId": "preset:living",
       "logoUrl": null
     },
     {
@@ -142,6 +205,62 @@
       "logoUrl": null
     },
     {
+      "id": "preset:ssg7club",
+      "name": "쓱세븐클럽",
+      "color": "#E3173E",
+      "categoryId": "preset:shopping",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:tuniverse",
+      "name": "T 우주패스",
+      "color": "#5A31F4",
+      "categoryId": "preset:shopping",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:chatgpt",
+      "name": "ChatGPT Plus",
+      "color": "#10A37F",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:claude",
+      "name": "클로드",
+      "color": "#D97757",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:gemini",
+      "name": "제미나이",
+      "color": "#4285F4",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:perplexity",
+      "name": "퍼플렉시티",
+      "color": "#20808D",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:cursor",
+      "name": "커서",
+      "color": "#1C1C1E",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:copilot",
+      "name": "깃허브 코파일럿",
+      "color": "#6E40C9",
+      "categoryId": "preset:ai",
+      "logoUrl": null
+    },
+    {
       "id": "preset:icloud",
       "name": "아이클라우드+",
       "color": "#3693F3",
@@ -156,10 +275,171 @@
       "logoUrl": null
     },
     {
+      "id": "preset:microsoft365",
+      "name": "마이크로소프트 365",
+      "color": "#D83B01",
+      "categoryId": "preset:cloud",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:mybox",
+      "name": "네이버 마이박스",
+      "color": "#03C75A",
+      "categoryId": "preset:cloud",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:dropbox",
+      "name": "드롭박스",
+      "color": "#0061FF",
+      "categoryId": "preset:cloud",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:millie",
+      "name": "밀리의 서재",
+      "color": "#E8B500",
+      "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
       "id": "preset:ridi",
       "name": "리디셀렉트",
       "color": "#1E9EFF",
       "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:welaaa",
+      "name": "윌라",
+      "color": "#6A3DE8",
+      "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:cremaclub",
+      "name": "크레마클럽",
+      "color": "#196AB3",
+      "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:kyobosam",
+      "name": "교보문고 sam",
+      "color": "#4B8B3B",
+      "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:kindleunlimited",
+      "name": "킨들 언리미티드",
+      "color": "#FF9900",
+      "categoryId": "preset:books",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:psplus",
+      "name": "PS 플러스",
+      "color": "#0070D1",
+      "categoryId": "preset:games",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:gamepass",
+      "name": "Xbox 게임 패스",
+      "color": "#107C10",
+      "categoryId": "preset:games",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:nintendo",
+      "name": "닌텐도 스위치 온라인",
+      "color": "#E60012",
+      "categoryId": "preset:games",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:applearcade",
+      "name": "애플 아케이드",
+      "color": "#FA3E54",
+      "categoryId": "preset:games",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:discord",
+      "name": "디스코드 니트로",
+      "color": "#5865F2",
+      "categoryId": "preset:games",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:notion",
+      "name": "노션",
+      "color": "#1C1C1E",
+      "categoryId": "preset:work",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:figma",
+      "name": "피그마",
+      "color": "#F24E1E",
+      "categoryId": "preset:work",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:canva",
+      "name": "캔바",
+      "color": "#00C4CC",
+      "categoryId": "preset:work",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:adobe",
+      "name": "어도비",
+      "color": "#ED2224",
+      "categoryId": "preset:work",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:onepassword",
+      "name": "1Password",
+      "color": "#0572EC",
+      "categoryId": "preset:work",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:duolingo",
+      "name": "듀오링고",
+      "color": "#58CC02",
+      "categoryId": "preset:learning",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:speak",
+      "name": "스픽",
+      "color": "#2F6BFF",
+      "categoryId": "preset:learning",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:malhaevoca",
+      "name": "말해보카",
+      "color": "#FF7A45",
+      "categoryId": "preset:learning",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:xpremium",
+      "name": "X 프리미엄",
+      "color": "#1C1C1E",
+      "categoryId": "preset:social",
+      "logoUrl": null
+    },
+    {
+      "id": "preset:kakaoemoticon",
+      "name": "이모티콘 플러스",
+      "color": "#F2C500",
+      "categoryId": "preset:social",
       "logoUrl": null
     }
   ]
