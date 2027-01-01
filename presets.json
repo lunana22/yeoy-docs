@@ -4,6 +4,10 @@
     {
       "id": "preset:netflix",
       "name": "넷플릭스",
+      "names": {
+        "en": "Netflix",
+        "ja": "Netflix"
+      },
       "color": "#E50914",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -11,6 +15,10 @@
     {
       "id": "preset:youtube",
       "name": "유튜브 프리미엄",
+      "names": {
+        "en": "YouTube Premium",
+        "ja": "YouTube Premium"
+      },
       "color": "#FF0000",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -18,6 +26,10 @@
     {
       "id": "preset:disney",
       "name": "디즈니+",
+      "names": {
+        "en": "Disney+",
+        "ja": "Disney+"
+      },
       "color": "#113CCF",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -25,6 +37,10 @@
     {
       "id": "preset:tving",
       "name": "티빙",
+      "names": {
+        "en": "TVING",
+        "ja": "TVING"
+      },
       "color": "#FF153C",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -32,6 +48,10 @@
     {
       "id": "preset:wavve",
       "name": "웨이브",
+      "names": {
+        "en": "Wavve",
+        "ja": "Wavve"
+      },
       "color": "#1351F9",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -39,6 +59,10 @@
     {
       "id": "preset:coupang",
       "name": "쿠팡 와우",
+      "names": {
+        "en": "Coupang WOW",
+        "ja": "Coupang WOW"
+      },
       "color": "#D70019",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -46,6 +70,10 @@
     {
       "id": "preset:watcha",
       "name": "왓챠",
+      "names": {
+        "en": "WATCHA",
+        "ja": "WATCHA"
+      },
       "color": "#FF0558",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -53,6 +81,10 @@
     {
       "id": "preset:laftel",
       "name": "라프텔",
+      "names": {
+        "en": "Laftel",
+        "ja": "Laftel"
+      },
       "color": "#816BFF",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -60,6 +92,10 @@
     {
       "id": "preset:appletv",
       "name": "애플 TV+",
+      "names": {
+        "en": "Apple TV+",
+        "ja": "Apple TV+"
+      },
       "color": "#1C1C1E",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -67,6 +103,10 @@
     {
       "id": "preset:amazonprime",
       "name": "아마존 프라임",
+      "names": {
+        "en": "Amazon Prime",
+        "ja": "Amazonプライム"
+      },
       "color": "#00A8E1",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -74,6 +114,10 @@
     {
       "id": "preset:chzzk",
       "name": "치지직 치트키",
+      "names": {
+        "en": "CHZZK Cheat Key",
+        "ja": "CHZZK Cheat Key"
+      },
       "color": "#00E693",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -81,6 +125,10 @@
     {
       "id": "preset:crunchyroll",
       "name": "크런치롤",
+      "names": {
+        "en": "Crunchyroll",
+        "ja": "Crunchyroll"
+      },
       "color": "#FF5E00",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -88,6 +136,10 @@
     {
       "id": "preset:hbomax",
       "name": "HBO Max",
+      "names": {
+        "en": "HBO Max",
+        "ja": "HBO Max"
+      },
       "color": "#5B2EE5",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -95,6 +147,10 @@
     {
       "id": "preset:unext",
       "name": "U-NEXT",
+      "names": {
+        "en": "U-NEXT",
+        "ja": "U-NEXT"
+      },
       "color": "#0A7CC1",
       "categoryId": "preset:streaming",
       "logoUrl": null
@@ -102,6 +158,10 @@
     {
       "id": "preset:spotify",
       "name": "스포티파이",
+      "names": {
+        "en": "Spotify",
+        "ja": "Spotify"
+      },
       "color": "#1DB954",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -109,6 +169,10 @@
     {
       "id": "preset:applemusic",
       "name": "애플 뮤직",
+      "names": {
+        "en": "Apple Music",
+        "ja": "Apple Music"
+      },
       "color": "#FA243C",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -116,6 +180,10 @@
     {
       "id": "preset:youtubemusic",
       "name": "유튜브 뮤직",
+      "names": {
+        "en": "YouTube Music",
+        "ja": "YouTube Music"
+      },
       "color": "#FF0000",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -123,6 +191,10 @@
     {
       "id": "preset:melon",
       "name": "멜론",
+      "names": {
+        "en": "Melon",
+        "ja": "Melon"
+      },
       "color": "#00CD3C",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -130,6 +202,10 @@
     {
       "id": "preset:genie",
       "name": "지니뮤직",
+      "names": {
+        "en": "Genie Music",
+        "ja": "Genie Music"
+      },
       "color": "#2C90F5",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -137,6 +213,10 @@
     {
       "id": "preset:flo",
       "name": "플로",
+      "names": {
+        "en": "FLO",
+        "ja": "FLO"
+      },
       "color": "#3F3FFF",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -144,6 +224,10 @@
     {
       "id": "preset:bugs",
       "name": "벅스",
+      "names": {
+        "en": "Bugs",
+        "ja": "Bugs"
+      },
       "color": "#FF3B28",
       "categoryId": "preset:music",
       "logoUrl": null
@@ -151,6 +235,10 @@
     {
       "id": "preset:mobile",
       "name": "휴대폰 요금",
+      "names": {
+        "en": "Phone bill",
+        "ja": "携帯料金"
+      },
       "color": "#3B82C4",
       "categoryId": "preset:living",
       "logoUrl": null
@@ -158,6 +246,10 @@
     {
       "id": "preset:internet",
       "name": "인터넷·TV",
+      "names": {
+        "en": "Internet & TV",
+        "ja": "ネット・TV"
+      },
       "color": "#5C6BC0",
       "categoryId": "preset:living",
       "logoUrl": null
@@ -165,6 +257,10 @@
     {
       "id": "preset:rental",
       "name": "렌탈",
+      "names": {
+        "en": "Rental",
+        "ja": "レンタル"
+      },
       "color": "#26A69A",
       "categoryId": "preset:living",
       "logoUrl": null
@@ -172,6 +268,10 @@
     {
       "id": "preset:insurance",
       "name": "보험",
+      "names": {
+        "en": "Insurance",
+        "ja": "保険"
+      },
       "color": "#7E8C9A",
       "categoryId": "preset:living",
       "logoUrl": null
@@ -179,6 +279,10 @@
     {
       "id": "preset:gym",
       "name": "헬스장",
+      "names": {
+        "en": "Gym",
+        "ja": "ジム"
+      },
       "color": "#EF6C4D",
       "categoryId": "preset:living",
       "logoUrl": null
@@ -186,6 +290,10 @@
     {
       "id": "preset:naverplus",
       "name": "네이버플러스 멤버십",
+      "names": {
+        "en": "Naver Plus",
+        "ja": "Naver Plus"
+      },
       "color": "#03C75A",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -193,6 +301,10 @@
     {
       "id": "preset:baeminclub",
       "name": "배민클럽",
+      "names": {
+        "en": "Baemin Club",
+        "ja": "Baemin Club"
+      },
       "color": "#2AC1BC",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -200,6 +312,10 @@
     {
       "id": "preset:kurly",
       "name": "컬리멤버스",
+      "names": {
+        "en": "Kurly Members",
+        "ja": "Kurly Members"
+      },
       "color": "#5F0080",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -207,6 +323,10 @@
     {
       "id": "preset:ssg7club",
       "name": "쓱세븐클럽",
+      "names": {
+        "en": "SSG 7 Club",
+        "ja": "SSG 7 Club"
+      },
       "color": "#E3173E",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -214,6 +334,10 @@
     {
       "id": "preset:tuniverse",
       "name": "T 우주패스",
+      "names": {
+        "en": "T Universe",
+        "ja": "T Universe"
+      },
       "color": "#5A31F4",
       "categoryId": "preset:shopping",
       "logoUrl": null
@@ -221,6 +345,10 @@
     {
       "id": "preset:chatgpt",
       "name": "ChatGPT Plus",
+      "names": {
+        "en": "ChatGPT Plus",
+        "ja": "ChatGPT Plus"
+      },
       "color": "#10A37F",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -228,6 +356,10 @@
     {
       "id": "preset:claude",
       "name": "클로드",
+      "names": {
+        "en": "Claude",
+        "ja": "Claude"
+      },
       "color": "#D97757",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -235,6 +367,10 @@
     {
       "id": "preset:gemini",
       "name": "제미나이",
+      "names": {
+        "en": "Gemini",
+        "ja": "Gemini"
+      },
       "color": "#4285F4",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -242,6 +378,10 @@
     {
       "id": "preset:perplexity",
       "name": "퍼플렉시티",
+      "names": {
+        "en": "Perplexity",
+        "ja": "Perplexity"
+      },
       "color": "#20808D",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -249,6 +389,10 @@
     {
       "id": "preset:cursor",
       "name": "커서",
+      "names": {
+        "en": "Cursor",
+        "ja": "Cursor"
+      },
       "color": "#1C1C1E",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -256,6 +400,10 @@
     {
       "id": "preset:copilot",
       "name": "깃허브 코파일럿",
+      "names": {
+        "en": "GitHub Copilot",
+        "ja": "GitHub Copilot"
+      },
       "color": "#6E40C9",
       "categoryId": "preset:ai",
       "logoUrl": null
@@ -263,6 +411,10 @@
     {
       "id": "preset:icloud",
       "name": "아이클라우드+",
+      "names": {
+        "en": "iCloud+",
+        "ja": "iCloud+"
+      },
       "color": "#3693F3",
       "categoryId": "preset:cloud",
       "logoUrl": null
@@ -270,6 +422,10 @@
     {
       "id": "preset:googleone",
       "name": "구글 원",
+      "names": {
+        "en": "Google One",
+        "ja": "Google One"
+      },
       "color": "#4285F4",
       "categoryId": "preset:cloud",
       "logoUrl": null
@@ -277,6 +433,10 @@
     {
       "id": "preset:microsoft365",
       "name": "마이크로소프트 365",
+      "names": {
+        "en": "Microsoft 365",
+        "ja": "Microsoft 365"
+      },
       "color": "#D83B01",
       "categoryId": "preset:cloud",
       "logoUrl": null
@@ -284,6 +444,10 @@
     {
       "id": "preset:mybox",
       "name": "네이버 마이박스",
+      "names": {
+        "en": "Naver MYBOX",
+        "ja": "Naver MYBOX"
+      },
       "color": "#03C75A",
       "categoryId": "preset:cloud",
       "logoUrl": null
@@ -291,6 +455,10 @@
     {
       "id": "preset:dropbox",
       "name": "드롭박스",
+      "names": {
+        "en": "Dropbox",
+        "ja": "Dropbox"
+      },
       "color": "#0061FF",
       "categoryId": "preset:cloud",
       "logoUrl": null
@@ -298,6 +466,10 @@
     {
       "id": "preset:millie",
       "name": "밀리의 서재",
+      "names": {
+        "en": "Millie's Library",
+        "ja": "Millie's Library"
+      },
       "color": "#E8B500",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -305,6 +477,10 @@
     {
       "id": "preset:ridi",
       "name": "리디셀렉트",
+      "names": {
+        "en": "RIDI Select",
+        "ja": "RIDI Select"
+      },
       "color": "#1E9EFF",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -312,6 +488,10 @@
     {
       "id": "preset:welaaa",
       "name": "윌라",
+      "names": {
+        "en": "Welaaa",
+        "ja": "Welaaa"
+      },
       "color": "#6A3DE8",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -319,6 +499,10 @@
     {
       "id": "preset:cremaclub",
       "name": "크레마클럽",
+      "names": {
+        "en": "Crema Club",
+        "ja": "Crema Club"
+      },
       "color": "#196AB3",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -326,6 +510,10 @@
     {
       "id": "preset:kyobosam",
       "name": "교보문고 sam",
+      "names": {
+        "en": "Kyobo sam",
+        "ja": "Kyobo sam"
+      },
       "color": "#4B8B3B",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -333,6 +521,10 @@
     {
       "id": "preset:kindleunlimited",
       "name": "킨들 언리미티드",
+      "names": {
+        "en": "Kindle Unlimited",
+        "ja": "Kindle Unlimited"
+      },
       "color": "#FF9900",
       "categoryId": "preset:books",
       "logoUrl": null
@@ -340,6 +532,10 @@
     {
       "id": "preset:psplus",
       "name": "PS 플러스",
+      "names": {
+        "en": "PS Plus",
+        "ja": "PS Plus"
+      },
       "color": "#0070D1",
       "categoryId": "preset:games",
       "logoUrl": null
@@ -347,6 +543,10 @@
     {
       "id": "preset:gamepass",
       "name": "Xbox 게임 패스",
+      "names": {
+        "en": "Xbox Game Pass",
+        "ja": "Xbox Game Pass"
+      },
       "color": "#107C10",
       "categoryId": "preset:games",
       "logoUrl": null
@@ -354,6 +554,10 @@
     {
       "id": "preset:nintendo",
       "name": "닌텐도 스위치 온라인",
+      "names": {
+        "en": "Switch Online",
+        "ja": "Switch Online"
+      },
       "color": "#E60012",
       "categoryId": "preset:games",
       "logoUrl": null
@@ -361,6 +565,10 @@
     {
       "id": "preset:applearcade",
       "name": "애플 아케이드",
+      "names": {
+        "en": "Apple Arcade",
+        "ja": "Apple Arcade"
+      },
       "color": "#FA3E54",
       "categoryId": "preset:games",
       "logoUrl": null
@@ -368,6 +576,10 @@
     {
       "id": "preset:discord",
       "name": "디스코드 니트로",
+      "names": {
+        "en": "Discord Nitro",
+        "ja": "Discord Nitro"
+      },
       "color": "#5865F2",
       "categoryId": "preset:games",
       "logoUrl": null
@@ -375,6 +587,10 @@
     {
       "id": "preset:notion",
       "name": "노션",
+      "names": {
+        "en": "Notion",
+        "ja": "Notion"
+      },
       "color": "#1C1C1E",
       "categoryId": "preset:work",
       "logoUrl": null
@@ -382,6 +598,10 @@
     {
       "id": "preset:figma",
       "name": "피그마",
+      "names": {
+        "en": "Figma",
+        "ja": "Figma"
+      },
       "color": "#F24E1E",
       "categoryId": "preset:work",
       "logoUrl": null
@@ -389,6 +609,10 @@
     {
       "id": "preset:canva",
       "name": "캔바",
+      "names": {
+        "en": "Canva",
+        "ja": "Canva"
+      },
       "color": "#00C4CC",
       "categoryId": "preset:work",
       "logoUrl": null
@@ -396,6 +620,10 @@
     {
       "id": "preset:adobe",
       "name": "어도비",
+      "names": {
+        "en": "Adobe",
+        "ja": "Adobe"
+      },
       "color": "#ED2224",
       "categoryId": "preset:work",
       "logoUrl": null
@@ -403,6 +631,10 @@
     {
       "id": "preset:onepassword",
       "name": "1Password",
+      "names": {
+        "en": "1Password",
+        "ja": "1Password"
+      },
       "color": "#0572EC",
       "categoryId": "preset:work",
       "logoUrl": null
@@ -410,6 +642,10 @@
     {
       "id": "preset:duolingo",
       "name": "듀오링고",
+      "names": {
+        "en": "Duolingo",
+        "ja": "Duolingo"
+      },
       "color": "#58CC02",
       "categoryId": "preset:learning",
       "logoUrl": null
@@ -417,6 +653,10 @@
     {
       "id": "preset:speak",
       "name": "스픽",
+      "names": {
+        "en": "Speak",
+        "ja": "スピーク"
+      },
       "color": "#2F6BFF",
       "categoryId": "preset:learning",
       "logoUrl": null
@@ -424,6 +664,10 @@
     {
       "id": "preset:malhaevoca",
       "name": "말해보카",
+      "names": {
+        "en": "Malhaevoca",
+        "ja": "Malhaevoca"
+      },
       "color": "#FF7A45",
       "categoryId": "preset:learning",
       "logoUrl": null
@@ -431,6 +675,10 @@
     {
       "id": "preset:xpremium",
       "name": "X 프리미엄",
+      "names": {
+        "en": "X Premium",
+        "ja": "Xプレミアム"
+      },
       "color": "#1C1C1E",
       "categoryId": "preset:social",
       "logoUrl": null
@@ -438,6 +686,10 @@
     {
       "id": "preset:kakaoemoticon",
       "name": "이모티콘 플러스",
+      "names": {
+        "en": "Emoticon Plus",
+        "ja": "Emoticon Plus"
+      },
       "color": "#F2C500",
       "categoryId": "preset:social",
       "logoUrl": null
